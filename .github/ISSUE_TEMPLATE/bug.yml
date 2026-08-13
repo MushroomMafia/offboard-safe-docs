@@ -1,0 +1,42 @@
+name: Product defect
+description: Report a sanitized, reproducible Offboard Safe issue.
+title: "[Defect]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: Never include access tokens, authentication URLs, customer data, org/user/record IDs, or unredacted screenshots. Use private vulnerability reporting for security issues.
+  - type: input
+    id: version
+    attributes:
+      label: Package version
+      placeholder: For example, 0.2.0.1
+    validations:
+      required: true
+  - type: input
+    id: salesforce
+    attributes:
+      label: Salesforce release and edition
+      placeholder: For example, Summer '26 Enterprise
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Sanitized reproduction
+      description: Include the scanner/action category and execution/coverage state.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior and sanitized error
+    validations:
+      required: true

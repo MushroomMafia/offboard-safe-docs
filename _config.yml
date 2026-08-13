@@ -1,0 +1,9 @@
+title: Offboard Safe
+description: Public documentation for Offboard Safe by MushroomMafia
+url: https://mushroommafia.github.io
+baseurl: /offboard-safe-docs
+markdown: kramdown
+exclude:
+  - README.md
+  - SECURITY.md
+  - SUPPORT.md
